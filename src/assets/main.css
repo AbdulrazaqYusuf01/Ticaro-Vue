@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 .app-max-width-container {
-  max-width: 1440px;
+  max-width: 1400px;
   margin: 0 auto;
 }
 
-@layer utilities {
+@layer base {
   body {
     font-family: "Inter", system-ui, -apple-system, sans-serif;
   }

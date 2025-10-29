@@ -4,7 +4,7 @@
       <div class="flex items-center justify-between">
         <a href="#/" class="text-2xl font-bold text-indigo-600">Ticaro</a>
 
-        <nav class="hidden md:flex items-center gap-6">
+        <nav class="md:flex items-center sm:hidden gap-6">
           <template v-if="user">
             <a href="#/dashboard" class="text-gray-700 hover:text-indigo-600"
               >Dashboard</a

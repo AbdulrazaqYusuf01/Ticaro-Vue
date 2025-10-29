@@ -4,7 +4,7 @@
   >
     <div
       :class="[
-        'w-16 h-16 rounded-xl bg-linear-to-br mb-6 flex items-center justify-center',
+        `w-16 h-16 rounded-xl bg-linear-to-br mb-6 flex items-center justify-center`,
         gradient,
       ]"
     >

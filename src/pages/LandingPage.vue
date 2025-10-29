@@ -2,9 +2,7 @@
   <div class="min-h-screen bg-linear-to-br from-blue-50 to-indigo-50">
     <Header />
 
-    <section
-      class="relative overflow-hidden bg-linear-to-r from-indigo-600 to-purple-600 text-white"
-    >
+    <section class="relative overflow-hidden bg-indigo-600 text-white">
       <div class="max-w-[1440px] mx-auto px-6 py-20 md:py-32 relative z-10">
         <div class="max-w-3xl">
           <h1 class="text-4xl md:text-6xl font-bold mb-6">
@@ -62,17 +60,17 @@
         <FeatureCard
           title="Real-time Tracking"
           description="Monitor ticket status in real-time with instant updates and notifications."
-          gradient="from-blue-500 to-cyan-500"
+          gradient="from-blue-500 to-blue-500"
         />
         <FeatureCard
           title="Smart Organization"
           description="Categorize and prioritize tickets with flexible status management."
-          gradient="from-purple-500 to-pink-500"
+          gradient="from-purple-500 to-purple-500"
         />
         <FeatureCard
           title="Seamless Workflow"
           description="Create, update, and resolve tickets with an intuitive interface."
-          gradient="from-orange-500 to-red-500"
+          gradient="from-orange-500 to-orange-500"
         />
       </div>
     </section>
