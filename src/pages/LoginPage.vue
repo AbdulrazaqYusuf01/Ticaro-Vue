@@ -26,7 +26,7 @@
                 'w-full px-4 py-3 rounded-lg border focus:outline-none focus:ring-2 focus:ring-indigo-500',
                 errors.email ? 'border-red-500' : 'border-gray-300',
               ]"
-              placeholder="demo@ticketflow.com"
+              placeholder="demo@ticaro.com"
             />
             <p v-if="errors.email" class="text-red-500 text-sm mt-1">
               {{ errors.email }}
@@ -71,8 +71,8 @@
           <p class="text-sm text-gray-700">
             <strong>Demo Credentials:</strong>
           </p>
-          <p class="text-sm text-gray-600">Email: demo@ticketflow.com</p>
-          <p class="text-sm text-gray-600">Password: demo123</p>
+          <p class="text-sm text-gray-600">Email: demo@feMentor.com</p>
+          <p class="text-sm text-gray-600">Password: !abdul.tsx</p>
         </div>
       </div>
     </div>
@@ -111,7 +111,7 @@ const handleSubmit = () => {
     return;
   }
 
-  if (email.value === "demo@ticketflow.com" && password.value === "demo123") {
+  if (email.value === "demo@feMentor.com" && password.value === "!abdul.tsx") {
     login({ email: email.value, name: "Demo User" });
     toast.value = { message: "Login successful!", type: "success" };
     setTimeout(() => {

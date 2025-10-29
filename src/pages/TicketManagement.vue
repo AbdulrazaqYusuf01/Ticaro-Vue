@@ -46,7 +46,6 @@ const handleDelete = (id) => {
 const handleSave = (ticketData) => {
   try {
     if (editingTicket.value) {
-      // Update existing ticket
       tickets.value = tickets.value.map((t) =>
         t.id === editingTicket.value.id
           ? {
